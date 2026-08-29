@@ -33,22 +33,20 @@ export const Invitation = () => {
         <div className="break" />
 
         {/* 초대 문구 */}
-        <div className="content">싱그러운 여름 향기 가득한 날</div>
-        <div className="content">소중한 분들을 모시고</div>
-        <div className="content">사랑의 약속을 하려고 합니다.</div>
+        <div className="content">10월에 어느 날 태어난 두 사람이 만나</div>
+        <div className="content">인생의 여정을 함께 하게 되었습니다.</div>
         <div className="break" />
-        <div className="content">햇살이 뜨거울 땐 가려주고,</div>
-        <div className="content">비가 오면 우산이 되어주는</div>
-        <div className="content">부부가 되겠습니다.</div>
+        <div className="content">소중한 당신에게 이 소식을 알릴 수 있어</div>
+        <div className="content">설렙니다.</div>
         <div className="break" />
-        <div className="content">기쁜날 함께 하시어</div>
-        <div className="content">저희의 앞날을 축복해 주세요.</div>
+        <div className="content">귀한 발걸음으로 저희의 새로운 시작을</div>
+        <div className="content">지켜봐 주시면 감사하겠습니다.</div>
 
         <div className="break" />
 
         {/* 혼주 및 신랑 정보 */}
         <div className="name">
-          {GROOM_FATHER} · {GROOM_MOTHER}
+          {GROOM_FATHER}·{GROOM_MOTHER}
           <span className="relation">
             의 <span className="relation-name">{GROOM_TITLE}</span>
           </span>{" "}
@@ -56,7 +54,7 @@ export const Invitation = () => {
         </div>
         {/* 혼주 및 신부 정보 */}
         <div className="name">
-          {BRIDE_FATHER} · {BRIDE_MOTHER}
+          {BRIDE_FATHER}·{BRIDE_MOTHER}
           <span className="relation">
             의 <span className="relation-name">{BRIDE_TITLE}</span>
           </span>{" "}

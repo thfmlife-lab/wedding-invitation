@@ -35,28 +35,16 @@ export const Location = () => {
           <div className="content">
             * 지하철 이용시
             <br />
-            지하철 2호선 <b>낙성대역 4번출구</b> 나와서
+            <b>대구도시철도 3호선 수성못역</b> 하차
             <br />
-            → 첫번째 골목 끼고 좌회전
-            <br />→ 마을버스 <b>관악 02번</b> 승차
-            <br />→ <b>서울대후문·연구공원 정류장</b> 하차
-            <br />
-            → 길 건너 간판 참고해 도보로 100m 이동
-            <br />
-            검은색 피라미드 유리 건물입니다.
+            도보 약 15분 소요
           </div>
           <div />
           <div className="content">
+            {/* TODO: 정확한 버스 노선/정류장은 예식장(053-765-2200)에 문의 후 교체하세요 */}
             * 버스 이용 시
             <br />
-            - 간선(파랑): 461, 641
-            <br />
-            - 지선(초록): 5413, 5524, 5528
-            <br />
-            반드시 <b>낙성대입구</b> 하차
-            <br />→ 마을버스 <b>관악 02번</b> 이용
-            <br />
-            이하 위와 동일합니다.
+            예식장(053-765-2200)에 문의 부탁드립니다.
           </div>
         </div>
 
@@ -68,20 +56,25 @@ export const Location = () => {
           <div className="heading">자가용</div>
           <div />
           <div className="content">
-            네이버 지도, 카카오 네비, 티맵 등 이용
-            <br />
-            <b>서울대학교 연구공원 웨딩홀</b> 검색
-            <br />
-            - 주차 요금은 무료입니다.
-            <br />
-            (주차장 이용 시 웨딩홀과 바로 연결)
+            네비게이션 <b>&quot;대구 웨딩뉴욕뉴욕&quot;</b> 검색
           </div>
+        </div>
+
+        {/* 전세버스 안내 */}
+        <div className="location-info">
+          <div className="transportation-icon-wrapper">
+            <BusIcon className="transportation-icon" />
+          </div>
+          <div className="heading">전세버스</div>
           <div />
           <div className="content">
-            <b>
-              ※ 서울대학교 정, 후문을 통과할 경우 통행료가 발생하므로
-              유의바랍니다. 낙성대 방향으로 이용해주세요.
-            </b>
+            일자 : 2026년 11월 7일(토)
+            <br />
+            시간 및 장소
+            <br />
+            오전 09:00 : 잠실 롯데타워
+            <br />
+            탑승버스 : 민지관광
           </div>
         </div>
       </LazyDiv>

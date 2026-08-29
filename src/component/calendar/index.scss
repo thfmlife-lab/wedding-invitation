@@ -1,4 +1,7 @@
 .calendar {
+  // The Wedding Day(달력) 페이지는 기존 폰트를 그대로 유지합니다.
+  font-family: "GrandpaSharing", "MapoGoldenPier";
+
   .calendar-wrapper {
     display: grid;
     grid-template-columns: repeat(7, 1fr);

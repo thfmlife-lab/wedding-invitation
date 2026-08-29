@@ -6,6 +6,20 @@
 }
 
 @font-face {
+  font-family: "NanumSungsil";
+  src: url("./NanumSungsil.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "GrandpaSharing";
+  src: url("./GrandpaSharing.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
   font-family: "Allura";
   src: url("./AlluraRegular.woff") format("woff");
   font-weight: 400;
