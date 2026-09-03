@@ -30,21 +30,20 @@ export const Location = () => {
           <div className="transportation-icon-wrapper">
             <BusIcon className="transportation-icon" />
           </div>
-          <div className="heading">대중교통</div>
+          <div className="heading">대중교통 (동대구역 기준)</div>
           <div />
           <div className="content">
-            * 지하철 이용시
+            * 지하철
             <br />
-            <b>대구도시철도 3호선 수성못역</b> 하차
-            <br />
-            도보 약 15분 소요
+            동대구역 1호선 → 명덕역 3호선 환승
+            <br />→ 수성못역 1번출구 하차, 도보 1km
           </div>
           <div />
           <div className="content">
-            {/* TODO: 정확한 버스 노선/정류장은 예식장(053-765-2200)에 문의 후 교체하세요 */}
-            * 버스 이용 시
+            * 버스
             <br />
-            예식장(053-765-2200)에 문의 부탁드립니다.
+            동대구역 건너 <b>814번</b> 승차 → 그랜드호텔앞 하차
+            <br />→ <b>수성1-1</b> 환승 → 불교한방병원건너2 하차
           </div>
         </div>
 
